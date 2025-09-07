@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GoVibe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="main-left">
+      <img src="main-logo.png" alt="GoVibe Logo" class="logo-img" />
+    </div>
+
+    <div class="main-right navigation">
+      <nav>
+        <ul class="nav">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<section id="about-panel" class="about-panel">
+  <div class="about-content">
+    <h2>About GoVibe</h2>
+    <p>At GoVibe, we believe in turning every trip into an unforgettable journey. 
+       Our mission is to connect people with the vibes, cultures, and stories that 
+       make traveling special.</p>
+
+    <h3>Our Services</h3>
+    <ul>
+      <li>✈️ Custom Travel Packages</li>
+      <li>🏨 Hotel & Stay Recommendations</li>
+      <li>🚗 Local Transport Assistance</li>
+      <li>🎉 Exclusive Events & Experiences</li>
+    </ul>
+
+    <button id="close-about" class="close-btn">Close</button>
+  </div>
+</section>
+
+<!-- Sticky Register Panel -->
+<section id="register-panel" class="register-panel">
+  <div class="register-content">
+    <h2>Register with GoVibe</h2>
+    <p>Fill out the form below to join us on unforgettable adventures ✨</p>
+
+    <form id="register-form">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" placeholder="Email Address" required />
+      <input type="tel" id="phone" placeholder="Phone Number" required />
+      <button type="submit" class="submit-btn">Register</button>
+    </form>
+
+    <button id="close-register" class="close-btn">Close</button>
+  </div>
+</section>
+
+<!-- Sticky Contact Us Panel -->
+<section id="contact-panel" class="contact-panel">
+  <div class="contact-content">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Drop us a message or reach out directly.</p>
+
+    <form id="contact-form">
+      <input type="text" id="contact-name" placeholder="Your Name" required />
+      <input type="email" id="contact-email" placeholder="Your Email" required />
+      <textarea id="contact-message" placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <p>📍 Location: Bangalore, India</p>
+      <p>📞 Phone: +91 98765 43210</p>
+      <p>✉️ Email: support@govibe.com</p>
+    </div>
+
+    <div class="map-container">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.9191069555286!2d77.59456241482255!3d12.971598890859469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c8a1d1%3A0x1234567890abcdef!2sBangalore!5e0!3m2!1sen!2sin!4v0000000000000" 
+        width="100%" 
+        height="250" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <button id="close-contact" class="close-btn">Close</button>
+  </div>
+</section>
+
+
+
+  <main>
+<section class="hero">
+  <div class="hero-left">
+    <img src="task1-img3.jpg" alt="Travel Adventure" class="main-img" />
+  </div>
+  <div class="hero-right">
+    <h1>Your Next Trip Awaits</h1>
+    <p class="main-description">
+      GoVibe is a travel company built for the explorers who chase good vibes 
+      and unforgettable memories. We believe travel isn’t just about destinations—it’s 
+      about the energy, the people you meet, and the stories you bring back.
+    </p>
+    <button class="btn" id="start-btn">Start One!</button>
+  </div>
+</section>
+
+
+<section class="select-destination">
+<h1 class="choose-destination-heading">
+Choose your destination!
+</h1>
+</section>
+
+ <aside class="destinations">
+    <div>
+      <img src="dubai2.avif" alt="Dubai" class="destination img-des1" />
+      <p class="destination-name">Dubai</p>
+    </div>
+    <div>
+      <img src="bali2.avif" alt="Bali" class="destination img-des2" />
+      <p class="destination-name">Bali</p>
+    </div>
+    <div>
+      <img src="swis.avif" alt="Switzerland" class="destination img-des3" />
+      <p class="destination-name">Switzerland</p>
+    </div>
+    <div>
+      <img src="goa.avif" alt="Goa" class="destination img-des4" />
+      <p class="destination-name">Goa</p>
+    </div>
+  </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
